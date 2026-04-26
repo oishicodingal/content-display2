@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <STYLE>
+        body{
+            margin: 0;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            line-height: 1.6;
+        }
+        nav{
+            background-color: rgb(214, 188, 70);
+            padding: 15px;
+            text-align: center;
+        }
+        nav a{
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bolder;
+            color: aliceblue;
+        }
+        nav a:hover{
+            color: black;
+            background-color: white;
+        }
+      .hero{
+        background: url('https://images.unsplash.com/photo-1524492412937-b28074a5d7da') no-repeat center/cover;
+        color: aliceblue;
+        padding: 100px 20px;
+        text-align: center;
+      }
+      .hero h1{
+        font-size: 60px;
+      }
+    section{
+        padding: 40px 20px;
+        text-align: center;
+    }
+    .culture{
+        background-color: beige;
+    }
+  .places{
+    background-color: bisque;
+  }
+.food{
+    background-color: antiquewhite;
+}
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    
+    
+}
+.card{
+    background-color:white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px black;
+}
+footer{
+    background-color: rgb(60, 60, 134);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+    </STYLE>
+</head>
+<body>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#culture">Culture</a>
+        <a href="#places">Places</a>
+        <a href="#food">Food</a>
+    </nav>
+    <div class="hero">
+        <h1>Welcome to India!</h1>
+        <p>Land of cultures.Colours and tradition!</p>
+    </div>
+    <section id="culture" class="culture">
+        <h2>Indian Culture</h2>
+        <p>India is known for its rich traditions, festivals, and diversity.</p>
+        
+        <div class="cards">
+        
+            <div class="card">🎉 Festivals like Diwali & Holi</div>
+        
+            <div class="card">🕉️ Spiritual heritage</div>
+        
+            <div class="card">💃 Classical dances</div>
+        
+        </div>
+    </section>
+    <section id="Places" class="places">
+    <h2>Famous Places</h2>
+    <div class="cards">
+        <div class="card">🕌Taj Mahal</div>
+        <div class="card">🏔️ Himalayas</div>
+        
+        <div class="card">🏖️ Goa Beaches</div>
+        
+        </div>
+    </div>
+    </section>
+    <section id="food" class="food">
+<h2>Delicious Food</h2>
+
+<div class="cards">
+
+    <div class="card">🍛 Biryani</div>
+
+    <div class="card">🥘 Butter Chicken</div>
+
+    <div class="card">🍬 Gulab Jamun</div>
+
+</div>
+    </section>
+    <footer>
+    FROM India 2026,4,23
+    </footer>
+</body>
+</html>
